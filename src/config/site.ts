@@ -24,6 +24,9 @@ export const ADS = {
   sidebarSlot: siteData.ad_slot_sidebar || '',
 } as const;
 
+export const GOOGLE_SITE_VERIFICATION: string =
+  (siteData as { google_site_verification?: string }).google_site_verification || '';
+
 export function href(path = '/'): string {
   const [pathname, ...rest] = path.split(/(?=[?#])/);
   let p = pathname.startsWith('/') ? pathname : `/${pathname}`;
