@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import '@fontsource-variable/inter';
 
-import { SITE, SITE_ORIGIN, ADS, GOOGLE_SITE_VERIFICATION, absolute, absoluteAsset } from '../config/site';
+import { SITE, SITE_ORIGIN, ADS, GOOGLE_SITE_VERIFICATION, TRACKING, absolute, absoluteAsset } from '../config/site';
 import { getLangFromUrl, alternatesFor, hreflangCode } from '../i18n/utils';
 
 interface Props {
@@ -94,6 +94,10 @@ const defaultAlt = alternates.find((alt) => alt.lang === 'en') ?? alternates[0];
         src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.client}`}
         crossorigin="anonymous"
       />
+    )}
+
+    {TRACKING.src && TRACKING.websiteId && (
+      <script is:inline defer src={TRACKING.src} data-website-id={TRACKING.websiteId} />
     )}
 
     <slot name="head" />

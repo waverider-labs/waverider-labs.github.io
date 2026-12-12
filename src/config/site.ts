@@ -27,6 +27,11 @@ export const ADS = {
 export const GOOGLE_SITE_VERIFICATION: string =
   (siteData as { google_site_verification?: string }).google_site_verification || '';
 
+export const TRACKING = {
+  src: (siteData as { tracking_src?: string }).tracking_src || '',
+  websiteId: (siteData as { tracking_website_id?: string }).tracking_website_id || '',
+} as const;
+
 export function href(path = '/'): string {
   const [pathname, ...rest] = path.split(/(?=[?#])/);
   let p = pathname.startsWith('/') ? pathname : `/${pathname}`;

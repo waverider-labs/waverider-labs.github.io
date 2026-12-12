@@ -81,6 +81,8 @@
   "ad_slot_banner": "",
   "ad_slot_sidebar": "",
   "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI",
+  "tracking_src": "https://umami.toolpings.com/script.js",
+  "tracking_website_id": "46857940-083d-40c9-9898-042577b41b26",
   "similar_games": [
     {
       "slug": "tap-road",
@@ -161,7 +163,9 @@
           "a": "Tap Road es un juego de navegador de Carreras y Conducción ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI"
+      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI",
+      "tracking_src": "https://umami.toolpings.com/script.js",
+      "tracking_website_id": "ff47835b-ba8e-4c6f-9eaf-54db63ae1b01"
     },
     {
       "slug": "escape-road-city-2",
@@ -242,7 +246,9 @@
           "a": "Escape Road City 2 es un juego de navegador de Carreras y Conducción ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI"
+      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI",
+      "tracking_src": "https://umami.toolpings.com/script.js",
+      "tracking_website_id": "2870c28d-8b2e-45a3-a1b7-bb89cd348477"
     },
     {
       "slug": "escape-road-2",
@@ -323,7 +329,9 @@
           "a": "Escape Road 2 es un juego de navegador de Carreras y Conducción ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI"
+      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI",
+      "tracking_src": "https://umami.toolpings.com/script.js",
+      "tracking_website_id": "63b6670a-75b6-4220-bc96-85c9a3f50f44"
     },
     {
       "slug": "jetski-race",
@@ -404,7 +412,9 @@
           "a": "Jetski Race es un juego de navegador de Carreras y Conducción ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI"
+      "google_site_verification": "PNesw5T_utEAZhLvAaPvsuCaw372g19p6LucyzQetlI",
+      "tracking_src": "https://umami.toolpings.com/script.js",
+      "tracking_website_id": "58b325b9-3af0-4841-9d06-cf3621a3493e"
     },
     {
       "slug": "traffic-road",
@@ -485,7 +495,9 @@
           "a": "Traffic Road es un juego de navegador de Carreras y Conducción ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": ""
+      "google_site_verification": "",
+      "tracking_src": "",
+      "tracking_website_id": ""
     },
     {
       "slug": "escape-road-3",
@@ -566,7 +578,9 @@
           "a": "Escape Road 3 es un juego de navegador de Carreras y Conducción ideal para partidas rápidas y superar tu mejor puntuación."
         }
       ],
-      "google_site_verification": ""
+      "google_site_verification": "",
+      "tracking_src": "",
+      "tracking_website_id": ""
     }
   ]
 }
