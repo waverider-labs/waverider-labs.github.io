@@ -1,0 +1,16 @@
+---
+import StaticPage from '../components/StaticPage.astro';
+import { MAIN_GAME } from '../data/games';
+---
+
+<StaticPage
+  lang="en"
+  title={`About ${MAIN_GAME.name}`}
+  description={MAIN_GAME.description_en}
+  canonicalPath="/about/"
+  heading={`About ${MAIN_GAME.name}`}
+  paragraphs={[
+    MAIN_GAME.description_en,
+    `${MAIN_GAME.name} is an instant-play HTML5 browser game in the ${MAIN_GAME.category} category. You can play directly in your browser without downloading or creating an account.`,
+  ]}
+/>

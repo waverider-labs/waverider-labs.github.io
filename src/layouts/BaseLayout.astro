@@ -1,0 +1,114 @@
+---
+import '../styles/global.css';
+import '@fontsource-variable/inter';
+
+import { SITE, SITE_ORIGIN, ADS, absolute, absoluteAsset } from '../config/site';
+import { getLangFromUrl, alternatesFor, hreflangCode } from '../i18n/utils';
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  /** Route path relative to site root WITHOUT base_path, e.g. `/about/` or `/es/games/slope-2/`. */
+  canonicalPath?: string;
+  ogType?: 'website' | 'article';
+  noindex?: boolean;
+}
+
+const {
+  title,
+  description,
+  image = SITE.thumbnailUrl || '/apple-touch-icon.png',
+  canonicalPath,
+  ogType = 'website',
+  noindex = false,
+} = Astro.props;
+
+const lang = getLangFromUrl(Astro.url);
+const canonical = canonicalPath
+  ? absolute(canonicalPath)
+  : new URL(Astro.url.pathname, SITE_ORIGIN).toString();
+const ogImage = absoluteAsset(image);
+const htmlLang = lang === 'es' ? 'es' : 'en';
+const alternates = alternatesFor(Astro.url).map((alt) => ({
+  ...alt,
+  url: new URL(alt.href, SITE_ORIGIN).toString(),
+}));
+const defaultAlt = alternates.find((alt) => alt.lang === 'en') ?? alternates[0];
+---
+
+<!doctype html>
+<html lang={htmlLang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content={SITE.themeColor} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+
+    <link rel="canonical" href={canonical} />
+    {alternates.map((alt) => (
+      <link rel="alternate" hreflang={hreflangCode(alt.lang)} href={alt.url} />
+    ))}
+    <link rel="alternate" hreflang="x-default" href={defaultAlt.url} />
+
+    <!-- Icons -->
+    <link rel="icon" href={absoluteAsset('/favicon.ico')} sizes="any" />
+    <link rel="apple-touch-icon" href={absoluteAsset('/apple-touch-icon.png')} />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content={ogType} />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+    <meta property="og:locale" content={lang === 'es' ? SITE.localeEs : SITE.locale} />
+    {alternates
+      .filter((alt) => alt.lang !== lang)
+      .map((alt) => (
+        <meta
+          property="og:locale:alternate"
+          content={alt.lang === 'es' ? SITE.localeEs : SITE.locale}
+        />
+      ))}
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+
+    {ADS.client && (
+      <script
+        is:inline
+        async
+        src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADS.client}`}
+        crossorigin="anonymous"
+      />
+    )}
+
+    <slot name="head" />
+  </head>
+  <body class="min-h-screen antialiased">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-[var(--accent)] focus:px-4 focus:py-2 focus:font-semibold focus:text-black"
+    >
+      Skip to content
+    </a>
+
+    <slot name="header" />
+
+    <main id="main-content">
+      <slot />
+    </main>
+
+    <slot name="footer" />
+  </body>
+</html>

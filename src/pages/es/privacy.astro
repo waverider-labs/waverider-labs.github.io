@@ -1,0 +1,16 @@
+---
+import StaticPage from '../../components/StaticPage.astro';
+import { SITE } from '../../config/site';
+---
+
+<StaticPage
+  lang="es"
+  title="Política de Privacidad"
+  description={`Política de privacidad de ${SITE.name}.`}
+  canonicalPath="/es/privacy/"
+  heading="Política de Privacidad"
+  paragraphs={[
+    `${SITE.name} ofrece juegos gratuitos para navegador sin necesidad de registro ni creación de cuentas.`,
+    `Los socios publicitarios de terceros pueden utilizar cookies o tecnologías similares para mostrar anuncios relevantes y medir su rendimiento.`,
+  ]}
+/>

@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/layout/Header.astro';
+import Footer from '../components/layout/Footer.astro';
+import { SITE } from '../config/site';
+import { getLangFromUrl, useTranslations, localizedHref } from '../i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+---
+
+<BaseLayout title={`404 | ${SITE.name}`} description={t('notFound.text')} noindex>
+  <Header slot="header" />
+  <div class="mx-auto flex max-w-xl flex-col items-center px-4 py-24 text-center">
+    <span class="chip">404</span>
+    <h1 class="font-display mt-4 text-3xl font-bold text-[var(--text-primary)] sm:text-4xl">
+      {t('notFound.title')}
+    </h1>
+    <p class="mt-3 text-sm text-[var(--text-secondary)]">{t('notFound.text')}</p>
+    <a href={localizedHref(lang, '/')} class="btn-primary mt-6">{t('notFound.cta')}</a>
+  </div>
+  <Footer slot="footer" />
+</BaseLayout>

@@ -1,0 +1,117 @@
+@import 'tailwindcss';
+@import 'tailwindcss/theme' layer(theme);
+
+@theme {
+  --color-primary-50: #eef3ff;
+  --color-primary-100: #dbe5ff;
+  --color-primary-200: #b9cbff;
+  --color-primary-300: #8caaff;
+  --color-primary-400: #6b8fff;
+  --color-primary-500: #4d78ff;
+  --color-primary-600: #345ce6;
+  --color-primary-700: #2847b8;
+  --color-primary-800: #213b8f;
+  --color-primary-900: #1b2f6b;
+  --color-primary-950: #111d40;
+
+  --color-surface-50: #f5f7ff;
+  --color-surface-100: #e7ebf7;
+  --color-surface-200: #c9d1e6;
+  --color-surface-300: #9aa6c4;
+  --color-surface-400: #6f7d9e;
+  --color-surface-500: #4c5776;
+  --color-surface-600: #333d5a;
+  --color-surface-700: #222a42;
+  --color-surface-800: #171e33;
+  --color-surface-900: #101527;
+  --color-surface-950: #080b16;
+
+  --color-accent-300: #ffd08a;
+  --color-accent-400: #ffb459;
+  --color-accent-500: #ff9a2e;
+  --color-accent-600: #f07d10;
+
+  --font-sans: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --font-display: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #080b16;
+  --bg-secondary: #0f1526;
+  --bg-elevated: #161d33;
+  --text-primary: #eef2ff;
+  --text-secondary: #a7b2ce;
+  --text-tertiary: #8591ae;
+  --border: #212a44;
+  --border-hover: #33405f;
+  --primary: var(--color-primary-500);
+  --accent: var(--color-accent-500);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scrollbar-gutter: stable;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  background-image:
+    radial-gradient(60rem 40rem at 50% -10%, rgb(77 120 255 / 0.16), transparent 70%),
+    linear-gradient(to right, rgb(255 255 255 / 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.025) 1px, transparent 1px);
+  background-size: auto, 64px 64px, 64px 64px;
+  background-attachment: fixed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary-400);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+::selection {
+  background-color: var(--color-primary-600);
+  color: #fff;
+}
+
+@layer components {
+  .btn,
+  .btn-primary,
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold whitespace-nowrap transition-all duration-150;
+  }
+
+  .btn-primary {
+    @apply bg-[var(--accent)] text-[#1a1103] shadow-[0_0_0_1px_rgb(255_154_46_/_0.4),0_10px_30px_-10px_rgb(255_154_46_/_0.8)] hover:bg-[var(--color-accent-400)] active:translate-y-px;
+  }
+
+  .btn-secondary {
+    @apply border border-[var(--border)] bg-[var(--bg-secondary)] text-[var(--text-primary)] hover:border-[var(--border-hover)] hover:bg-[var(--bg-elevated)];
+  }
+
+  .card {
+    @apply rounded-2xl border border-[var(--border)] bg-[var(--bg-secondary)];
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--bg-secondary)] px-3 py-1 text-xs font-medium text-[var(--text-secondary)];
+  }
+
+  .kbd {
+    @apply inline-flex min-w-[1.6rem] items-center justify-center rounded-md border border-[var(--border-hover)] border-b-2 bg-[var(--bg-elevated)] px-1.5 py-0.5 font-mono text-[0.8rem] font-semibold text-[var(--text-primary)];
+  }
+}
+
+/* Theater mode expands the game player across the full container */
+body.theater-mode .game-layout-grid {
+  grid-template-columns: minmax(0, 1fr) !important;
+}
+body.theater-mode .game-sidebar {
+  display: none;
+}

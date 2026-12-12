@@ -1,0 +1,212 @@
+---
+import { SITE, GAME_SRC } from '../../config/site';
+import { localizeCategory } from '../../data/games';
+import { getLangFromUrl, useTranslations } from '../../i18n/utils';
+
+interface Props {
+  src?: string;
+  poster?: string;
+  title?: string;
+  category?: string;
+}
+
+const {
+  src = GAME_SRC,
+  poster = SITE.thumbnailUrl,
+  title = SITE.name,
+  category = SITE.category,
+} = Astro.props;
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+const localizedCat = localizeCategory(category, lang);
+---
+
+<div class="not-prose">
+  <div
+    id="game-shell"
+    class="group relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-[var(--border-hover)] bg-[#05070f] shadow-[0_0_0_1px_rgb(255_255_255_/_0.04),0_40px_80px_-40px_rgb(77_120_255_/_0.65)] sm:aspect-video"
+    data-src={src}
+    data-title={title}
+  >
+    {poster && (
+      <div id="game-poster-bg" class="absolute inset-0" aria-hidden="true">
+        <img
+          src={poster}
+          alt=""
+          width="1280"
+          height="720"
+          class="h-full w-full scale-110 object-cover opacity-55 blur-2xl"
+          loading="eager"
+          decoding="async"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-[#05070f]/85 via-transparent to-[#05070f]/90"></div>
+      </div>
+    )}
+
+    {poster && (
+      <img
+        id="game-poster"
+        src={poster}
+        width="1280"
+        height="720"
+        alt={`${title} — ${t('game.posterAlt')}`}
+        class="absolute inset-0 h-full w-full object-contain"
+        fetchpriority="high"
+        decoding="async"
+      />
+    )}
+
+    <div
+      id="game-veil"
+      class="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-[radial-gradient(ellipse_at_center,rgba(6,9,18,0.86)_0%,rgba(6,9,18,0.72)_42%,rgba(6,9,18,0.5)_100%)] p-6 text-center backdrop-blur-[3px]"
+    >
+      <button id="game-play" type="button" class="btn-primary !px-6 !py-3.5 !text-base">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="h-5 w-5" aria-hidden="true">
+          <path d="M8 5v14l11-7z" />
+        </svg>
+        {t('game.play')}
+      </button>
+      <p class="max-w-sm text-xs leading-relaxed text-[var(--text-secondary)]">
+        {t('game.playHint')}
+      </p>
+    </div>
+
+    <div
+      id="game-loader"
+      class="absolute inset-0 hidden flex-col items-center justify-center gap-3 bg-[#060912] text-center"
+      aria-live="polite"
+    >
+      <span class="h-8 w-8 animate-spin rounded-full border-2 border-[var(--border-hover)] border-t-[var(--accent)]"></span>
+      <p class="text-sm font-medium text-[var(--text-primary)]">{t('game.loading')}</p>
+      <p class="max-w-xs text-xs text-[var(--text-tertiary)]">{t('game.loadingNote')}</p>
+      <a
+        id="game-slow-link"
+        href={src}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mt-1 hidden text-xs font-medium text-[var(--color-primary-300)] underline underline-offset-2"
+      >
+        {t('game.openTab')}
+      </a>
+    </div>
+
+    <noscript>
+      <div class="absolute inset-0 flex items-center justify-center bg-[#060912] p-6 text-center">
+        <a href={src} target="_blank" rel="noopener noreferrer" class="btn-primary">{t('game.openTab')}</a>
+      </div>
+    </noscript>
+  </div>
+
+  <div class="mt-3 flex flex-wrap items-center justify-between gap-3">
+    <div class="flex flex-wrap items-center gap-2 text-xs text-[var(--text-tertiary)]">
+      <span class="chip">{localizedCat}</span>
+      <span class="chip">HTML5</span>
+    </div>
+    <div class="flex flex-wrap items-center gap-2">
+      <button id="game-reload" type="button" class="btn-secondary !px-3.5 !py-2 !text-xs">
+        {t('game.reload')}
+      </button>
+      <button
+        id="game-theater"
+        type="button"
+        class="btn-secondary hidden !px-3.5 !py-2 !text-xs lg:inline-flex"
+        data-enter-label={t('game.theater')}
+        data-exit-label={t('game.exitTheater')}
+      >
+        {t('game.theater')}
+      </button>
+      <button
+        id="game-fullscreen"
+        type="button"
+        class="btn-secondary !px-3.5 !py-2 !text-xs"
+        data-enter-label={t('game.fullscreen')}
+        data-exit-label={t('game.exitFullscreen')}
+      >
+        {t('game.fullscreen')}
+      </button>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+  (() => {
+    const shell = document.getElementById('game-shell');
+    const playBtn = document.getElementById('game-play');
+    const veil = document.getElementById('game-veil');
+    const poster = document.getElementById('game-poster');
+    const posterBg = document.getElementById('game-poster-bg');
+    const loader = document.getElementById('game-loader');
+    const slowLink = document.getElementById('game-slow-link');
+    const fsBtn = document.getElementById('game-fullscreen');
+    const theaterBtn = document.getElementById('game-theater');
+    const reloadBtn = document.getElementById('game-reload');
+    if (!shell || !playBtn) return;
+
+    const src = shell.getAttribute('data-src');
+    const title = shell.getAttribute('data-title') || 'Game';
+    let iframe = null;
+
+    function mountGame() {
+      if (!src) return;
+      if (iframe) iframe.remove();
+      if (veil) veil.classList.add('hidden');
+      if (loader) {
+        loader.classList.remove('hidden');
+        loader.classList.add('flex');
+      }
+
+      const slowTimer = setTimeout(() => {
+        if (slowLink) slowLink.classList.remove('hidden');
+      }, 6000);
+
+      iframe = document.createElement('iframe');
+      iframe.src = src;
+      iframe.title = title;
+      iframe.className = 'absolute inset-0 h-full w-full border-0';
+      iframe.allow = 'fullscreen; autoplay; gamepad; clipboard-write';
+      iframe.setAttribute('allowfullscreen', '');
+      iframe.addEventListener('load', () => {
+        clearTimeout(slowTimer);
+        if (loader) {
+          loader.classList.add('hidden');
+          loader.classList.remove('flex');
+        }
+        if (poster) poster.classList.add('hidden');
+        if (posterBg) posterBg.classList.add('hidden');
+      });
+      shell.appendChild(iframe);
+    }
+
+    playBtn.addEventListener('click', mountGame);
+    if (reloadBtn) reloadBtn.addEventListener('click', mountGame);
+
+    if (theaterBtn) {
+      theaterBtn.addEventListener('click', () => {
+        const active = document.body.classList.toggle('theater-mode');
+        theaterBtn.textContent = active
+          ? theaterBtn.getAttribute('data-exit-label') || 'Exit theater'
+          : theaterBtn.getAttribute('data-enter-label') || 'Theater';
+      });
+    }
+
+    if (fsBtn) {
+      fsBtn.addEventListener('click', async () => {
+        try {
+          if (!document.fullscreenElement) {
+            await shell.requestFullscreen();
+            fsBtn.textContent = fsBtn.getAttribute('data-exit-label') || 'Exit fullscreen';
+          } else {
+            await document.exitFullscreen();
+            fsBtn.textContent = fsBtn.getAttribute('data-enter-label') || 'Fullscreen';
+          }
+        } catch {}
+      });
+      document.addEventListener('fullscreenchange', () => {
+        if (!document.fullscreenElement && fsBtn) {
+          fsBtn.textContent = fsBtn.getAttribute('data-enter-label') || 'Fullscreen';
+        }
+      });
+    }
+  })();
+</script>

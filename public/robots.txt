@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wave-rider.github.io/sitemap-index.xml

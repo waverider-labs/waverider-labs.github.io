@@ -1,0 +1,68 @@
+---
+/**
+ * AdSlot.astro — zero-CLS reserved ad container.
+ * Renders an active AdSense unit when `ad_client` and slot ID are configured
+ * in Feishu Base. In development mode without ad config, displays a visual
+ * layout guide; in production without ad config, stays hidden to keep the UI clean.
+ */
+import { ADS } from '../../config/site';
+import { getLangFromUrl, useTranslations } from '../../i18n/utils';
+
+interface Props {
+  variant: 'banner' | 'sidebar' | 'in-content';
+  class?: string;
+}
+
+const { variant, class: className = '' } = Astro.props;
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+
+const slotId = variant === 'sidebar' ? ADS.sidebarSlot : ADS.bannerSlot;
+const hasLiveAd = Boolean(ADS.client && slotId);
+const showPlaceholder = !hasLiveAd && import.meta.env.DEV;
+
+const sizeClasses =
+  variant === 'sidebar'
+    ? 'min-h-[250px] w-full'
+    : variant === 'banner'
+      ? 'min-h-[90px] w-full max-w-[728px] mx-auto'
+      : 'min-h-[100px] w-full';
+---
+
+{(hasLiveAd || showPlaceholder) && (
+  <div
+    role="complementary"
+    class:list={[
+      'ad-slot flex flex-col items-center justify-center overflow-hidden rounded-xl border border-dashed border-[var(--border)] bg-[var(--bg-secondary)]/60 p-2 text-center',
+      sizeClasses,
+      className,
+    ]}
+    aria-label={t('ads.label')}
+  >
+    {hasLiveAd ? (
+      <ins
+        class="adsbygoogle block w-full"
+        style={variant === 'sidebar' ? 'display:inline-block;width:300px;height:250px' : 'display:block'}
+        data-ad-client={ADS.client}
+        data-ad-slot={slotId}
+        data-ad-format={variant === 'sidebar' ? undefined : 'auto'}
+        data-full-width-responsive={variant === 'sidebar' ? undefined : 'true'}
+      />
+    ) : (
+      <div class="flex flex-col items-center justify-center gap-1 text-[var(--text-tertiary)]">
+        <span class="text-[0.65rem] font-semibold tracking-widest uppercase opacity-60">
+          {t('ads.label')} (Dev)
+        </span>
+        <span class="text-[0.7rem] opacity-40">
+          {variant === 'sidebar' ? '300 × 250' : '728 × 90 / Responsive'}
+        </span>
+      </div>
+    )}
+  </div>
+)}
+
+{hasLiveAd && (
+  <script is:inline>
+    (window.adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+)}

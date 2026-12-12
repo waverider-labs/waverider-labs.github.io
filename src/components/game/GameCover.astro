@@ -1,0 +1,25 @@
+---
+import type { GameEntry } from '../../data/games';
+
+interface Props {
+  game: GameEntry;
+}
+
+const { game } = Astro.props;
+---
+
+{game.thumbnail_url ? (
+  <img
+    src={game.thumbnail_url}
+    alt={game.name}
+    width="320"
+    height="200"
+    class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+    loading="lazy"
+    decoding="async"
+  />
+) : (
+  <div class="flex h-full w-full items-center justify-center bg-gradient-to-br from-[var(--color-primary-800)] to-[var(--bg-elevated)] p-2 text-center text-xs font-bold text-[var(--text-primary)]">
+    {game.name}
+  </div>
+)}

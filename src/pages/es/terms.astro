@@ -1,0 +1,16 @@
+---
+import StaticPage from '../../components/StaticPage.astro';
+import { SITE } from '../../config/site';
+---
+
+<StaticPage
+  lang="es"
+  title="Términos de Uso"
+  description={`Términos de uso de ${SITE.name}.`}
+  canonicalPath="/es/terms/"
+  heading="Términos de Uso"
+  paragraphs={[
+    `Al acceder a ${SITE.name}, aceptas utilizar el sitio web y los juegos integrados para entretenimiento personal y lícito.`,
+    `Todas las marcas y recursos de los juegos pertenecen a sus respectivos propietarios y editores.`,
+  ]}
+/>

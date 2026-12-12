@@ -1,0 +1,15 @@
+---
+import GameDetail from '../../../components/game/GameDetail.astro';
+import { SIMILAR_GAMES } from '../../../data/games';
+
+export function getStaticPaths() {
+  return SIMILAR_GAMES.map((game) => ({
+    params: { slug: game.slug },
+    props: { game },
+  }));
+}
+
+const { game } = Astro.props;
+---
+
+<GameDetail game={game} lang="es" />

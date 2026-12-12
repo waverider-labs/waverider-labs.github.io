@@ -1,0 +1,565 @@
+{
+  "slug": "wave-rider",
+  "name": "Wave Rider",
+  "category": "Racing & Road",
+  "traffic": 4700,
+  "primary_keyword": "wave rider",
+  "source_url": "https://azgames.io/wave-rider",
+  "game_embed_url": "https://gamea.azgame.io/wave-rider/",
+  "thumbnail_url": "https://azgames.io/upload/imgs/waverider5.png",
+  "site_origin": "https://wave-rider.github.io",
+  "base_path": "/",
+  "title_en": "Wave Rider — Play Free Online in Your Browser",
+  "description_en": "Wave Rider is a casual, endless surfing game that drops you into a fresh high-speed race: control your surfboards or jet skis to ride waves and dodge obstacles.",
+  "controls_en": [
+    [
+      "A / D or ← / →",
+      "Steer left and right"
+    ],
+    [
+      "W / ↑",
+      "Accelerate / Boost"
+    ],
+    [
+      "S / ↓",
+      "Brake / Reverse"
+    ],
+    [
+      "Space",
+      "Handbrake / Action"
+    ]
+  ],
+  "faq_en": [
+    {
+      "q": "How do I play Wave Rider for free?",
+      "a": "Click the Play button above to launch Wave Rider directly in your browser. No downloads, plugins, or account registration are needed."
+    },
+    {
+      "q": "Can I play Wave Rider unblocked on school or work networks?",
+      "a": "Yes, Wave Rider runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+    },
+    {
+      "q": "What kind of game is Wave Rider?",
+      "a": "Wave Rider is a Racing & Road browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+    }
+  ],
+  "title_es": "Wave Rider — Juega Gratis Online en tu Navegador",
+  "description_es": "Juega a Wave Rider gratis online en tu navegador. Un emocionante juego de Carreras y Conducción con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+  "controls_es": [
+    [
+      "A / D o ← / →",
+      "Girar a la izquierda y derecha"
+    ],
+    [
+      "W / ↑",
+      "Acelerar / Turbo"
+    ],
+    [
+      "S / ↓",
+      "Frenar / Marcha atrás"
+    ],
+    [
+      "Espacio",
+      "Freno de mano / Acción"
+    ]
+  ],
+  "faq_es": [
+    {
+      "q": "¿Cómo puedo jugar a Wave Rider gratis?",
+      "a": "Haz clic en el botón Jugar de arriba para iniciar Wave Rider directamente en tu navegador, sin descargas ni registro."
+    },
+    {
+      "q": "¿Funciona Wave Rider en Chromebook y dispositivos móviles?",
+      "a": "Sí, Wave Rider funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+    },
+    {
+      "q": "¿Qué tipo de juego es Wave Rider?",
+      "a": "Wave Rider es un juego de navegador de Carreras y Conducción ideal para partidas rápidas y superar tu mejor puntuación."
+    }
+  ],
+  "ad_client": "",
+  "ad_slot_banner": "",
+  "ad_slot_sidebar": "",
+  "similar_games": [
+    {
+      "slug": "tap-road",
+      "name": "Tap Road",
+      "category": "Racing & Road",
+      "traffic": 12200,
+      "primary_keyword": "tap road",
+      "source_url": "https://azgames.io/tap-road",
+      "game_embed_url": "https://azgames.io/game/tap-road/",
+      "thumbnail_url": "https://azgames.io/upload/imgs/taproad.jpg",
+      "site_origin": "https://tap-road.github.io",
+      "base_path": "/",
+      "title_en": "Tap Road — Play Free Online in Your Browser",
+      "description_en": "Tap Road is an exciting 3D high-speed, endless ball rolling game where you guide a glowing ball along a neon track filled with obstacles and sharp turns.",
+      "controls_en": [
+        [
+          "A / D or ← / →",
+          "Steer left and right"
+        ],
+        [
+          "W / ↑",
+          "Accelerate / Boost"
+        ],
+        [
+          "S / ↓",
+          "Brake / Reverse"
+        ],
+        [
+          "Space",
+          "Handbrake / Action"
+        ]
+      ],
+      "faq_en": [
+        {
+          "q": "How do I play Tap Road for free?",
+          "a": "Click the Play button above to launch Tap Road directly in your browser. No downloads, plugins, or account registration are needed."
+        },
+        {
+          "q": "Can I play Tap Road unblocked on school or work networks?",
+          "a": "Yes, Tap Road runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+        },
+        {
+          "q": "What kind of game is Tap Road?",
+          "a": "Tap Road is a Racing & Road browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+        }
+      ],
+      "title_es": "Tap Road — Juega Gratis Online en tu Navegador",
+      "description_es": "Juega a Tap Road gratis online en tu navegador. Un emocionante juego de Carreras y Conducción con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+      "controls_es": [
+        [
+          "A / D o ← / →",
+          "Girar a la izquierda y derecha"
+        ],
+        [
+          "W / ↑",
+          "Acelerar / Turbo"
+        ],
+        [
+          "S / ↓",
+          "Frenar / Marcha atrás"
+        ],
+        [
+          "Espacio",
+          "Freno de mano / Acción"
+        ]
+      ],
+      "faq_es": [
+        {
+          "q": "¿Cómo puedo jugar a Tap Road gratis?",
+          "a": "Haz clic en el botón Jugar de arriba para iniciar Tap Road directamente en tu navegador, sin descargas ni registro."
+        },
+        {
+          "q": "¿Funciona Tap Road en Chromebook y dispositivos móviles?",
+          "a": "Sí, Tap Road funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+        },
+        {
+          "q": "¿Qué tipo de juego es Tap Road?",
+          "a": "Tap Road es un juego de navegador de Carreras y Conducción ideal para partidas rápidas y superar tu mejor puntuación."
+        }
+      ]
+    },
+    {
+      "slug": "escape-road-city-2",
+      "name": "Escape Road City 2",
+      "category": "Racing & Road",
+      "traffic": 6200,
+      "primary_keyword": "escape road city 2",
+      "source_url": "https://azgames.io/escape-road-city-2",
+      "game_embed_url": "https://game.azgame.io/escape-road-city-2/",
+      "thumbnail_url": "https://azgames.io/upload/imgs/escaperoadcity2.png",
+      "site_origin": "https://escape-road-city-2.github.io",
+      "base_path": "/",
+      "title_en": "Escape Road City 2 — Play Free Online in Your Browser",
+      "description_en": "Escape Road City 2 is the exciting update to the popular action-escape game Escape Road City. Navigate challenging city roads, dodge obstacles, and master your skills to make a daring getaway.",
+      "controls_en": [
+        [
+          "A / D or ← / →",
+          "Steer left and right"
+        ],
+        [
+          "W / ↑",
+          "Accelerate / Boost"
+        ],
+        [
+          "S / ↓",
+          "Brake / Reverse"
+        ],
+        [
+          "Space",
+          "Handbrake / Action"
+        ]
+      ],
+      "faq_en": [
+        {
+          "q": "How do I play Escape Road City 2 for free?",
+          "a": "Click the Play button above to launch Escape Road City 2 directly in your browser. No downloads, plugins, or account registration are needed."
+        },
+        {
+          "q": "Can I play Escape Road City 2 unblocked on school or work networks?",
+          "a": "Yes, Escape Road City 2 runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+        },
+        {
+          "q": "What kind of game is Escape Road City 2?",
+          "a": "Escape Road City 2 is a Racing & Road browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+        }
+      ],
+      "title_es": "Escape Road City 2 — Juega Gratis Online en tu Navegador",
+      "description_es": "Juega a Escape Road City 2 gratis online en tu navegador. Un emocionante juego de Carreras y Conducción con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+      "controls_es": [
+        [
+          "A / D o ← / →",
+          "Girar a la izquierda y derecha"
+        ],
+        [
+          "W / ↑",
+          "Acelerar / Turbo"
+        ],
+        [
+          "S / ↓",
+          "Frenar / Marcha atrás"
+        ],
+        [
+          "Espacio",
+          "Freno de mano / Acción"
+        ]
+      ],
+      "faq_es": [
+        {
+          "q": "¿Cómo puedo jugar a Escape Road City 2 gratis?",
+          "a": "Haz clic en el botón Jugar de arriba para iniciar Escape Road City 2 directamente en tu navegador, sin descargas ni registro."
+        },
+        {
+          "q": "¿Funciona Escape Road City 2 en Chromebook y dispositivos móviles?",
+          "a": "Sí, Escape Road City 2 funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+        },
+        {
+          "q": "¿Qué tipo de juego es Escape Road City 2?",
+          "a": "Escape Road City 2 es un juego de navegador de Carreras y Conducción ideal para partidas rápidas y superar tu mejor puntuación."
+        }
+      ]
+    },
+    {
+      "slug": "escape-road-2",
+      "name": "Escape Road 2",
+      "category": "Racing & Road",
+      "traffic": 5100,
+      "primary_keyword": "escape road 2",
+      "source_url": "https://azgames.io/escape-road-2",
+      "game_embed_url": "https://game.azgame.io/escape-road-2/",
+      "thumbnail_url": "https://azgames.io/upload/imgs/escaperoad21.png",
+      "site_origin": "https://escape-road-2.github.io",
+      "base_path": "/",
+      "title_en": "Escape Road 2 — Play Free Online in Your Browser",
+      "description_en": "Escape Road 2 is the intense sequel in the Escape Road series, bringing even more thrilling police chases and high-speed action through chaotic city streets.",
+      "controls_en": [
+        [
+          "A / D or ← / →",
+          "Steer left and right"
+        ],
+        [
+          "W / ↑",
+          "Accelerate / Boost"
+        ],
+        [
+          "S / ↓",
+          "Brake / Reverse"
+        ],
+        [
+          "Space",
+          "Handbrake / Action"
+        ]
+      ],
+      "faq_en": [
+        {
+          "q": "How do I play Escape Road 2 for free?",
+          "a": "Click the Play button above to launch Escape Road 2 directly in your browser. No downloads, plugins, or account registration are needed."
+        },
+        {
+          "q": "Can I play Escape Road 2 unblocked on school or work networks?",
+          "a": "Yes, Escape Road 2 runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+        },
+        {
+          "q": "What kind of game is Escape Road 2?",
+          "a": "Escape Road 2 is a Racing & Road browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+        }
+      ],
+      "title_es": "Escape Road 2 — Juega Gratis Online en tu Navegador",
+      "description_es": "Juega a Escape Road 2 gratis online en tu navegador. Un emocionante juego de Carreras y Conducción con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+      "controls_es": [
+        [
+          "A / D o ← / →",
+          "Girar a la izquierda y derecha"
+        ],
+        [
+          "W / ↑",
+          "Acelerar / Turbo"
+        ],
+        [
+          "S / ↓",
+          "Frenar / Marcha atrás"
+        ],
+        [
+          "Espacio",
+          "Freno de mano / Acción"
+        ]
+      ],
+      "faq_es": [
+        {
+          "q": "¿Cómo puedo jugar a Escape Road 2 gratis?",
+          "a": "Haz clic en el botón Jugar de arriba para iniciar Escape Road 2 directamente en tu navegador, sin descargas ni registro."
+        },
+        {
+          "q": "¿Funciona Escape Road 2 en Chromebook y dispositivos móviles?",
+          "a": "Sí, Escape Road 2 funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+        },
+        {
+          "q": "¿Qué tipo de juego es Escape Road 2?",
+          "a": "Escape Road 2 es un juego de navegador de Carreras y Conducción ideal para partidas rápidas y superar tu mejor puntuación."
+        }
+      ]
+    },
+    {
+      "slug": "jetski-race",
+      "name": "Jetski Race",
+      "category": "Racing & Road",
+      "traffic": 4100,
+      "primary_keyword": "jetski race",
+      "source_url": "https://azgames.io/jetski-race",
+      "game_embed_url": "https://game.azgame.io/jetski-race/",
+      "thumbnail_url": "https://azgames.io/upload/imgs/flippyrace.png",
+      "site_origin": "https://jetski-race.github.io",
+      "base_path": "/",
+      "title_en": "Jetski Race — Play Free Online in Your Browser",
+      "description_en": "Jetski Race is An exciting arcade racing game! Glide through waves, perform daring flips, and navigate obstacles as you race to the finish. Jump into the action now!",
+      "controls_en": [
+        [
+          "A / D or ← / →",
+          "Steer left and right"
+        ],
+        [
+          "W / ↑",
+          "Accelerate / Boost"
+        ],
+        [
+          "S / ↓",
+          "Brake / Reverse"
+        ],
+        [
+          "Space",
+          "Handbrake / Action"
+        ]
+      ],
+      "faq_en": [
+        {
+          "q": "How do I play Jetski Race for free?",
+          "a": "Click the Play button above to launch Jetski Race directly in your browser. No downloads, plugins, or account registration are needed."
+        },
+        {
+          "q": "Can I play Jetski Race unblocked on school or work networks?",
+          "a": "Yes, Jetski Race runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+        },
+        {
+          "q": "What kind of game is Jetski Race?",
+          "a": "Jetski Race is a Racing & Road browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+        }
+      ],
+      "title_es": "Jetski Race — Juega Gratis Online en tu Navegador",
+      "description_es": "Juega a Jetski Race gratis online en tu navegador. Un emocionante juego de Carreras y Conducción con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+      "controls_es": [
+        [
+          "A / D o ← / →",
+          "Girar a la izquierda y derecha"
+        ],
+        [
+          "W / ↑",
+          "Acelerar / Turbo"
+        ],
+        [
+          "S / ↓",
+          "Frenar / Marcha atrás"
+        ],
+        [
+          "Espacio",
+          "Freno de mano / Acción"
+        ]
+      ],
+      "faq_es": [
+        {
+          "q": "¿Cómo puedo jugar a Jetski Race gratis?",
+          "a": "Haz clic en el botón Jugar de arriba para iniciar Jetski Race directamente en tu navegador, sin descargas ni registro."
+        },
+        {
+          "q": "¿Funciona Jetski Race en Chromebook y dispositivos móviles?",
+          "a": "Sí, Jetski Race funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+        },
+        {
+          "q": "¿Qué tipo de juego es Jetski Race?",
+          "a": "Jetski Race es un juego de navegador de Carreras y Conducción ideal para partidas rápidas y superar tu mejor puntuación."
+        }
+      ]
+    },
+    {
+      "slug": "traffic-road",
+      "name": "Traffic Road",
+      "category": "Racing & Road",
+      "traffic": 2600,
+      "primary_keyword": "traffic road",
+      "source_url": "https://azgames.io/traffic-road",
+      "game_embed_url": "https://azgames.io/game/traffic-road/",
+      "thumbnail_url": "https://azgames.io/upload/imgs/trafficroad.png",
+      "site_origin": "https://traffic-road.github.io",
+      "base_path": "/",
+      "title_en": "Traffic Road — Play Free Online in Your Browser",
+      "description_en": "Traffic Road is a fast-paced motorcycle driving game where players navigate through heavy highway traffic without crashing and score best points for skillful riding.",
+      "controls_en": [
+        [
+          "A / D or ← / →",
+          "Steer left and right"
+        ],
+        [
+          "W / ↑",
+          "Accelerate / Boost"
+        ],
+        [
+          "S / ↓",
+          "Brake / Reverse"
+        ],
+        [
+          "Space",
+          "Handbrake / Action"
+        ]
+      ],
+      "faq_en": [
+        {
+          "q": "How do I play Traffic Road for free?",
+          "a": "Click the Play button above to launch Traffic Road directly in your browser. No downloads, plugins, or account registration are needed."
+        },
+        {
+          "q": "Can I play Traffic Road unblocked on school or work networks?",
+          "a": "Yes, Traffic Road runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+        },
+        {
+          "q": "What kind of game is Traffic Road?",
+          "a": "Traffic Road is a Racing & Road browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+        }
+      ],
+      "title_es": "Traffic Road — Juega Gratis Online en tu Navegador",
+      "description_es": "Juega a Traffic Road gratis online en tu navegador. Un emocionante juego de Carreras y Conducción con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+      "controls_es": [
+        [
+          "A / D o ← / →",
+          "Girar a la izquierda y derecha"
+        ],
+        [
+          "W / ↑",
+          "Acelerar / Turbo"
+        ],
+        [
+          "S / ↓",
+          "Frenar / Marcha atrás"
+        ],
+        [
+          "Espacio",
+          "Freno de mano / Acción"
+        ]
+      ],
+      "faq_es": [
+        {
+          "q": "¿Cómo puedo jugar a Traffic Road gratis?",
+          "a": "Haz clic en el botón Jugar de arriba para iniciar Traffic Road directamente en tu navegador, sin descargas ni registro."
+        },
+        {
+          "q": "¿Funciona Traffic Road en Chromebook y dispositivos móviles?",
+          "a": "Sí, Traffic Road funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+        },
+        {
+          "q": "¿Qué tipo de juego es Traffic Road?",
+          "a": "Traffic Road es un juego de navegador de Carreras y Conducción ideal para partidas rápidas y superar tu mejor puntuación."
+        }
+      ]
+    },
+    {
+      "slug": "escape-road-3",
+      "name": "Escape Road 3",
+      "category": "Racing & Road",
+      "traffic": 1500,
+      "primary_keyword": "escape road 3",
+      "source_url": "https://azgames.io/escape-road-3",
+      "game_embed_url": "https://gamea.azgame.io/escape-road-3/",
+      "thumbnail_url": "https://azgames.io/upload/imgs/escaperoad3.png",
+      "site_origin": "https://escape-road-3.github.io",
+      "base_path": "/",
+      "title_en": "Escape Road 3 — Play Free Online in Your Browser",
+      "description_en": "Looking for a new Escape Road experience? Look no further since Escape Road 3 has arrived, offering a bunch of brand-new features for absolutely fresher gameplay.",
+      "controls_en": [
+        [
+          "A / D or ← / →",
+          "Steer left and right"
+        ],
+        [
+          "W / ↑",
+          "Accelerate / Boost"
+        ],
+        [
+          "S / ↓",
+          "Brake / Reverse"
+        ],
+        [
+          "Space",
+          "Handbrake / Action"
+        ]
+      ],
+      "faq_en": [
+        {
+          "q": "How do I play Escape Road 3 for free?",
+          "a": "Click the Play button above to launch Escape Road 3 directly in your browser. No downloads, plugins, or account registration are needed."
+        },
+        {
+          "q": "Can I play Escape Road 3 unblocked on school or work networks?",
+          "a": "Yes, Escape Road 3 runs as a lightweight HTML5 web game directly in your browser and works on most Chromebooks, laptops, and mobile devices."
+        },
+        {
+          "q": "What kind of game is Escape Road 3?",
+          "a": "Escape Road 3 is a Racing & Road browser game designed for quick sessions, high scores, and responsive arcade gameplay."
+        }
+      ],
+      "title_es": "Escape Road 3 — Juega Gratis Online en tu Navegador",
+      "description_es": "Juega a Escape Road 3 gratis online en tu navegador. Un emocionante juego de Carreras y Conducción con carga instantánea, controles sencillos y diversión sin descargas ni registro.",
+      "controls_es": [
+        [
+          "A / D o ← / →",
+          "Girar a la izquierda y derecha"
+        ],
+        [
+          "W / ↑",
+          "Acelerar / Turbo"
+        ],
+        [
+          "S / ↓",
+          "Frenar / Marcha atrás"
+        ],
+        [
+          "Espacio",
+          "Freno de mano / Acción"
+        ]
+      ],
+      "faq_es": [
+        {
+          "q": "¿Cómo puedo jugar a Escape Road 3 gratis?",
+          "a": "Haz clic en el botón Jugar de arriba para iniciar Escape Road 3 directamente en tu navegador, sin descargas ni registro."
+        },
+        {
+          "q": "¿Funciona Escape Road 3 en Chromebook y dispositivos móviles?",
+          "a": "Sí, Escape Road 3 funciona directamente en navegadores modernos de escritorio, Chromebook y teléfonos móviles."
+        },
+        {
+          "q": "¿Qué tipo de juego es Escape Road 3?",
+          "a": "Escape Road 3 es un juego de navegador de Carreras y Conducción ideal para partidas rápidas y superar tu mejor puntuación."
+        }
+      ]
+    }
+  ]
+}
